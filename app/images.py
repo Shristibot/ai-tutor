@@ -54,9 +54,8 @@ def pick_image(query, answer_text, items, img_vecs, grounded=True):
     """
 
     # Do not show an image if the answer is not grounded.
-    if not grounded:
+    if not grounded or answer_text.strip() == "I couldn't find that in this chapter.":
         return None
-
     # Create embeddings for the question and answer.
     qv = llm.embed([
         "search_query: " + query,

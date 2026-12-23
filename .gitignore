@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+
+# Generated topic data (chunks and embeddings)
+data/[0-9a-f]*/
+
+# macOS system files
+.DS_Store
