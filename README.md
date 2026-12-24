@@ -2,6 +2,11 @@
 
 An AI-powered science tutor that answers questions from uploaded textbook PDFs using Retrieval-Augmented Generation (RAG) and displays relevant educational diagrams.
 
+## Demo Video
+
+Watch the AI Tutor project demonstration:
+[Watch AI Tutor Demo Video] (https://drive.google.com/file/d/1_4Q8-Q5IIc_gKYcn-hFpLAwp_DC-pb9V/view?usp=sharing)
+
 ## Features
 
 - Upload textbook PDFs.
